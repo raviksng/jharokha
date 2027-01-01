@@ -1,0 +1,563 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		081FE4467E6CA3FC6D0FF597 /* Voice.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EED3EAB1F41AA5D6C2A7D23 /* Voice.swift */; };
+		0C6F025D529E151358313B45 /* JharokhaShare.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FB8B24EA546BB4EE8CF3110C /* JharokhaShare.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		13D3D05C892DE6D72B345F9B /* Inbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273C475559AEB8F8AC7EC5B8 /* Inbox.swift */; };
+		2247EA7A0394CC1110AEBEB8 /* Vault.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF112046FAD5095B1666824C /* Vault.swift */; };
+		5BC17B140E7F7BC6F915D2D1 /* Inbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 273C475559AEB8F8AC7EC5B8 /* Inbox.swift */; };
+		6471090BAD3296B3ECE64E77 /* Delivery.swift in Sources */ = {isa = PBXBuildFile; fileRef = E13A2711A374ECE933737A97 /* Delivery.swift */; };
+		6C8A4EB028BCE564DF794D1B /* Shortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82C6142E03E560564B635777 /* Shortcuts.swift */; };
+		AB3510CD83037AA8CB87A19F /* Jharokha.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D698127ACA5D87CADAE0E5B /* Jharokha.swift */; };
+		E10458F1D793B039708F5ABF /* ShareController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3B98E0F4A5FD6C928388E141 /* ShareController.swift */; };
+		E34A6892383D39E2F044A8FC /* Google.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C897D6BFAC3E15DD0F6EBB4 /* Google.swift */; };
+		FEA1CBE08C908125D9922DDF /* PrivateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E48ECADDA4A9E6CD2666A75 /* PrivateTests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		364CEEF364D6B7AB089507A8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F390D73EC1B7C97E8D6A534F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 99194F7C69C88B7752223AB8;
+			remoteInfo = JharokhaShare;
+		};
+		ABD1A7ACEEEDEE045CDA2EB0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F390D73EC1B7C97E8D6A534F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 60E1B3F4467B2682F1BEDFCC;
+			remoteInfo = Jharokha;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		1C8A2FCD95354668263C2ACE /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				0C6F025D529E151358313B45 /* JharokhaShare.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		1F7330F4A3124204AF7FFC7E /* Jharokha.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Jharokha.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		273C475559AEB8F8AC7EC5B8 /* Inbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inbox.swift; sourceTree = "<group>"; };
+		3B98E0F4A5FD6C928388E141 /* ShareController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareController.swift; sourceTree = "<group>"; };
+		3C897D6BFAC3E15DD0F6EBB4 /* Google.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Google.swift; sourceTree = "<group>"; };
+		56C49D61F206D144AD5E3252 /* Base.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		5EED3EAB1F41AA5D6C2A7D23 /* Voice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Voice.swift; sourceTree = "<group>"; };
+		6E48ECADDA4A9E6CD2666A75 /* PrivateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrivateTests.swift; sourceTree = "<group>"; };
+		82C6142E03E560564B635777 /* Shortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shortcuts.swift; sourceTree = "<group>"; };
+		9D698127ACA5D87CADAE0E5B /* Jharokha.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Jharokha.swift; sourceTree = "<group>"; };
+		A65D8023504FFFC3FC6D7F04 /* PrivateTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = PrivateTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		DF112046FAD5095B1666824C /* Vault.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Vault.swift; sourceTree = "<group>"; };
+		E13A2711A374ECE933737A97 /* Delivery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Delivery.swift; sourceTree = "<group>"; };
+		FB8B24EA546BB4EE8CF3110C /* JharokhaShare.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = JharokhaShare.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		059E2B2ECE14B80A3CF40B0E /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				273C475559AEB8F8AC7EC5B8 /* Inbox.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		5C911F1030EC9D05AE6DD625 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				6E48ECADDA4A9E6CD2666A75 /* PrivateTests.swift */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		6BD64CF92A313E7CA576434F /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				56C49D61F206D144AD5E3252 /* Base.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		ACA72B10BE90812A4237FB23 = {
+			isa = PBXGroup;
+			children = (
+				CD6EC101781FFB610416A83D /* App */,
+				6BD64CF92A313E7CA576434F /* Config */,
+				BD2BF9599E937B3CE9897F1A /* Share */,
+				059E2B2ECE14B80A3CF40B0E /* Shared */,
+				5C911F1030EC9D05AE6DD625 /* Tests */,
+				EEBCDE9AD655799C853F83F3 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BD2BF9599E937B3CE9897F1A /* Share */ = {
+			isa = PBXGroup;
+			children = (
+				3B98E0F4A5FD6C928388E141 /* ShareController.swift */,
+			);
+			path = Share;
+			sourceTree = "<group>";
+		};
+		CD6EC101781FFB610416A83D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				E13A2711A374ECE933737A97 /* Delivery.swift */,
+				3C897D6BFAC3E15DD0F6EBB4 /* Google.swift */,
+				9D698127ACA5D87CADAE0E5B /* Jharokha.swift */,
+				82C6142E03E560564B635777 /* Shortcuts.swift */,
+				DF112046FAD5095B1666824C /* Vault.swift */,
+				5EED3EAB1F41AA5D6C2A7D23 /* Voice.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		EEBCDE9AD655799C853F83F3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1F7330F4A3124204AF7FFC7E /* Jharokha.app */,
+				FB8B24EA546BB4EE8CF3110C /* JharokhaShare.appex */,
+				A65D8023504FFFC3FC6D7F04 /* PrivateTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3DBF4E06AAB28AD5B7D45581 /* PrivateTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 55EB080BC4721C59F886288D /* Build configuration list for PBXNativeTarget "PrivateTests" */;
+			buildPhases = (
+				34BFD98AC875FCBFD4DF6677 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				17410C3435E7099126423CF3 /* PBXTargetDependency */,
+			);
+			name = PrivateTests;
+			packageProductDependencies = (
+			);
+			productName = PrivateTests;
+			productReference = A65D8023504FFFC3FC6D7F04 /* PrivateTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		60E1B3F4467B2682F1BEDFCC /* Jharokha */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49C16042D38CE787E5EF828F /* Build configuration list for PBXNativeTarget "Jharokha" */;
+			buildPhases = (
+				F04C527F587D1BC90E3A325D /* Sources */,
+				1C8A2FCD95354668263C2ACE /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F1A238D2AFF1153FB507E368 /* PBXTargetDependency */,
+			);
+			name = Jharokha;
+			packageProductDependencies = (
+			);
+			productName = Jharokha;
+			productReference = 1F7330F4A3124204AF7FFC7E /* Jharokha.app */;
+			productType = "com.apple.product-type.application";
+		};
+		99194F7C69C88B7752223AB8 /* JharokhaShare */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4E46BE00F923889FD7895EAF /* Build configuration list for PBXNativeTarget "JharokhaShare" */;
+			buildPhases = (
+				1BEFAA19EA47658C4A5BF252 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = JharokhaShare;
+			packageProductDependencies = (
+			);
+			productName = JharokhaShare;
+			productReference = FB8B24EA546BB4EE8CF3110C /* JharokhaShare.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F390D73EC1B7C97E8D6A534F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					3DBF4E06AAB28AD5B7D45581 = {
+						ProvisioningStyle = Automatic;
+					};
+					60E1B3F4467B2682F1BEDFCC = {
+						ProvisioningStyle = Automatic;
+					};
+					99194F7C69C88B7752223AB8 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 78B09B58F6A82D1410F92699 /* Build configuration list for PBXProject "Jharokha" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = ACA72B10BE90812A4237FB23;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = EEBCDE9AD655799C853F83F3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				60E1B3F4467B2682F1BEDFCC /* Jharokha */,
+				99194F7C69C88B7752223AB8 /* JharokhaShare */,
+				3DBF4E06AAB28AD5B7D45581 /* PrivateTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1BEFAA19EA47658C4A5BF252 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				13D3D05C892DE6D72B345F9B /* Inbox.swift in Sources */,
+				E10458F1D793B039708F5ABF /* ShareController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		34BFD98AC875FCBFD4DF6677 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FEA1CBE08C908125D9922DDF /* PrivateTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F04C527F587D1BC90E3A325D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6471090BAD3296B3ECE64E77 /* Delivery.swift in Sources */,
+				E34A6892383D39E2F044A8FC /* Google.swift in Sources */,
+				5BC17B140E7F7BC6F915D2D1 /* Inbox.swift in Sources */,
+				AB3510CD83037AA8CB87A19F /* Jharokha.swift in Sources */,
+				6C8A4EB028BCE564DF794D1B /* Shortcuts.swift in Sources */,
+				2247EA7A0394CC1110AEBEB8 /* Vault.swift in Sources */,
+				081FE4467E6CA3FC6D0FF597 /* Voice.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		17410C3435E7099126423CF3 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 60E1B3F4467B2682F1BEDFCC /* Jharokha */;
+			targetProxy = ABD1A7ACEEEDEE045CDA2EB0 /* PBXContainerItemProxy */;
+		};
+		F1A238D2AFF1153FB507E368 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 99194F7C69C88B7752223AB8 /* JharokhaShare */;
+			targetProxy = 364CEEF364D6B7AB089507A8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		071BC780C83E67145D0EDDF6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 56C49D61F206D144AD5E3252 /* Base.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				INFOPLIST_FILE = Config/Share.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JHAROKHA_BUNDLE).share";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		342BAABA80E1624F3B64BC30 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		5E75153DAC0A31CE80267679 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9F266FCA078C6E4579E4BB95 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 56C49D61F206D144AD5E3252 /* Base.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JHAROKHA_BUNDLE)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B13444A9907ACE915CA70E8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 56C49D61F206D144AD5E3252 /* Base.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JHAROKHA_BUNDLE)";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D9858873293F1E9036F96949 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rks.jharokha.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jharokha.app/Jharokha";
+			};
+			name = Release;
+		};
+		D9BBB5BB4C665677641F7200 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.rks.jharokha.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Jharokha.app/Jharokha";
+			};
+			name = Debug;
+		};
+		EB6FC74578A251B82A78075B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 56C49D61F206D144AD5E3252 /* Base.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				INFOPLIST_FILE = Config/Share.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(JHAROKHA_BUNDLE).share";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		49C16042D38CE787E5EF828F /* Build configuration list for PBXNativeTarget "Jharokha" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B13444A9907ACE915CA70E8F /* Debug */,
+				9F266FCA078C6E4579E4BB95 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4E46BE00F923889FD7895EAF /* Build configuration list for PBXNativeTarget "JharokhaShare" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				071BC780C83E67145D0EDDF6 /* Debug */,
+				EB6FC74578A251B82A78075B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		55EB080BC4721C59F886288D /* Build configuration list for PBXNativeTarget "PrivateTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D9BBB5BB4C665677641F7200 /* Debug */,
+				D9858873293F1E9036F96949 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		78B09B58F6A82D1410F92699 /* Build configuration list for PBXProject "Jharokha" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5E75153DAC0A31CE80267679 /* Debug */,
+				342BAABA80E1624F3B64BC30 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F390D73EC1B7C97E8D6A534F /* Project object */;
+}

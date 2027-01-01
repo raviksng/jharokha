@@ -1,0 +1,83 @@
+# Never commit family photos, videos, exports or manifests
+*.jpg
+*.jpeg
+*.heic
+*.heif
+*.png
+*.gif
+*.webp
+*.tif
+*.tiff
+*.dng
+*.raw
+*.mov
+*.mp4
+*.m4v
+*.zip
+*.tgz
+*.tar.gz
+manifest*.csv
+inbox/
+exports/
+takeout/
+labels/
+out/
+
+# Public-domain or synthetic test fixtures only
+
+# Config and secrets
+jharokha.toml
+.env
+*.env
+secrets/
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# AWS CDK
+cdk.out/
+
+# macOS
+.DS_Store
+.ruff_cache/
+.hypothesis/
+*.db*
+*.sqlite*
+*.avif
+*.7z
+*.tar
+*.gz
+*.mkv
+*.avi
+*.webm
+*.bmp
+*.svgz
+*.f16.npy
+.local/
+*.npz
+
+# Local search and private data
+*.npy
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.part
+*.log
+models/
+JharokhaPreview/
+results.json
+vision.json
+ios/Config/Local.xcconfig
+**/xcuserdata/
+*.xcuserstate
+*.mobileprovision
+*.p12
+*GoogleService-Info*.plist
+client_secret*.json
+*.xcarchive/

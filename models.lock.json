@@ -1,0 +1,212 @@
+[
+  {
+    "repo": "google/siglip2-so400m-patch14-384",
+    "revision": "e8e487298228002f3d8a82e0cd5c8ea9c567f57f",
+    "path": "config.json",
+    "size": 559,
+    "digest": "git:7c1e0ed1759922fc4eb362d3b405958e829f364d"
+  },
+  {
+    "repo": "google/siglip2-so400m-patch14-384",
+    "revision": "e8e487298228002f3d8a82e0cd5c8ea9c567f57f",
+    "path": "model.safetensors",
+    "size": 4544143072,
+    "digest": "9f4f4a49f908ef0c979bce8ff5a5c0e88882dc6c5dc4304387cbbd152558e2c2"
+  },
+  {
+    "repo": "google/siglip2-so400m-patch14-384",
+    "revision": "e8e487298228002f3d8a82e0cd5c8ea9c567f57f",
+    "path": "preprocessor_config.json",
+    "size": 394,
+    "digest": "git:e9e084ab5a0d74573432f1dcf11c1bdd8d9b3655"
+  },
+  {
+    "repo": "google/siglip2-so400m-patch14-384",
+    "revision": "e8e487298228002f3d8a82e0cd5c8ea9c567f57f",
+    "path": "special_tokens_map.json",
+    "size": 636,
+    "digest": "git:8d6368f7e735fbe4781bf6e956b7c6ad0586df80"
+  },
+  {
+    "repo": "google/siglip2-so400m-patch14-384",
+    "revision": "e8e487298228002f3d8a82e0cd5c8ea9c567f57f",
+    "path": "tokenizer.json",
+    "size": 34363039,
+    "digest": "cb9140fae3ac5122c972d37adf83e1248471a38147ad76f8215c8872c6fd8322"
+  },
+  {
+    "repo": "google/siglip2-so400m-patch14-384",
+    "revision": "e8e487298228002f3d8a82e0cd5c8ea9c567f57f",
+    "path": "tokenizer.model",
+    "size": 4241003,
+    "digest": "61a7b147390c64585d6c3543dd6fc636906c9af3865a5548f27f31aee1d4c8e2"
+  },
+  {
+    "repo": "google/siglip2-so400m-patch14-384",
+    "revision": "e8e487298228002f3d8a82e0cd5c8ea9c567f57f",
+    "path": "tokenizer_config.json",
+    "size": 47164,
+    "digest": "git:d97c5412159422c3b56fbc99076b1dcc25dd7856"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "added_tokens.json",
+    "size": 605,
+    "digest": "git:482ced4679301bf287ebb310bdd1790eb4514232"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "chat_template.json",
+    "size": 1050,
+    "digest": "git:732bd68bc5427d1fb6c06a59b3bf2456b2155d24"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "config.json",
+    "size": 1660,
+    "digest": "git:716640c58b6e31b6c86cf12e25978a9f578e4850"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "merges.txt",
+    "size": 1671853,
+    "digest": "git:31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "model-00001-of-00002.safetensors",
+    "size": 5330940405,
+    "digest": "f80072ac0e82a2ace0740eab995f6f9ae2623adb55e6906e21c2f8edca537803"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "model-00002-of-00002.safetensors",
+    "size": 306561369,
+    "digest": "016bd9d3596e9b824f5a527875e5830414552c950eee794e98efb44c1cd8dc6a"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "model.safetensors.index.json",
+    "size": 107528,
+    "digest": "git:757757a2fcc2944665f9941049287bf1d4b46b86"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "preprocessor_config.json",
+    "size": 350,
+    "digest": "git:7f3b746825e5eef53ed8ed57a91df9e86ee62c0a"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "special_tokens_map.json",
+    "size": 613,
+    "digest": "git:ac23c0aaa2434523c494330aeb79c58395378103"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "tokenizer.json",
+    "size": 11421896,
+    "digest": "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "tokenizer_config.json",
+    "size": 7256,
+    "digest": "git:df3a9d96759529ca1006eb6db024bbb099a97578"
+  },
+  {
+    "repo": "mlx-community/Qwen2.5-VL-7B-Instruct-4bit",
+    "revision": "fdcc572e8b05ba9daeaf71be8c9e4267c826ff9b",
+    "path": "vocab.json",
+    "size": 2776833,
+    "digest": "git:4783fe10ac3adce15ac8f358ef5462739852c569"
+  },
+  {
+    "repo": "immich-app/buffalo_l",
+    "revision": "d09715916a0778919a770c343533641e250b8699",
+    "path": "detection/model.onnx",
+    "size": 16923827,
+    "digest": "5838f7fe053675b1c7a08b633df49e7af5495cee0493c7dcf6697200b85b5b91"
+  },
+  {
+    "repo": "immich-app/buffalo_l",
+    "revision": "d09715916a0778919a770c343533641e250b8699",
+    "path": "recognition/model.onnx",
+    "size": 174383860,
+    "digest": "4c06341c33c2ca1f86781dab0e829f88ad5b64be9fba56e56bc9ebdefc619e43"
+  },
+  {
+    "repo": "timm/vit_large_patch14_clip_224.openai",
+    "revision": "18d0535469bb561bf468d76c1d73aa35156c922b",
+    "path": "config.json",
+    "size": 619,
+    "digest": "git:b3fe5e4ed648cb0a2be17b4ce0a994b8bbea95c0"
+  },
+  {
+    "repo": "timm/vit_large_patch14_clip_224.openai",
+    "revision": "18d0535469bb561bf468d76c1d73aa35156c922b",
+    "path": "merges.txt",
+    "size": 524619,
+    "digest": "git:76e821f1b6f0a9709293c3b6b51ed90980b3166b"
+  },
+  {
+    "repo": "timm/vit_large_patch14_clip_224.openai",
+    "revision": "18d0535469bb561bf468d76c1d73aa35156c922b",
+    "path": "open_clip_config.json",
+    "size": 558,
+    "digest": "git:b5c9a0f69deebea5d521d329c9ef857184db13e4"
+  },
+  {
+    "repo": "timm/vit_large_patch14_clip_224.openai",
+    "revision": "18d0535469bb561bf468d76c1d73aa35156c922b",
+    "path": "open_clip_model.safetensors",
+    "size": 1710517724,
+    "digest": "9ce2e8a8ebfff3793d7d375ad6d3c35cb9aebf3de7ace0fc7308accab7cd207e"
+  },
+  {
+    "repo": "timm/vit_large_patch14_clip_224.openai",
+    "revision": "18d0535469bb561bf468d76c1d73aa35156c922b",
+    "path": "special_tokens_map.json",
+    "size": 588,
+    "digest": "git:cf0682d6de72c1547f41b4f6d7c59f62deffef94"
+  },
+  {
+    "repo": "timm/vit_large_patch14_clip_224.openai",
+    "revision": "18d0535469bb561bf468d76c1d73aa35156c922b",
+    "path": "tokenizer.json",
+    "size": 3642035,
+    "digest": "git:2678952b7d32756b6fb4a3012a8f62d66cdecdc1"
+  },
+  {
+    "repo": "timm/vit_large_patch14_clip_224.openai",
+    "revision": "18d0535469bb561bf468d76c1d73aa35156c922b",
+    "path": "tokenizer_config.json",
+    "size": 706,
+    "digest": "git:cc5adb8e243d228289e38199208539e2c440faab"
+  },
+  {
+    "repo": "timm/vit_large_patch14_clip_224.openai",
+    "revision": "18d0535469bb561bf468d76c1d73aa35156c922b",
+    "path": "vocab.json",
+    "size": 862328,
+    "digest": "git:182766ce89b439768edadda342519f33802f5364"
+  },
+  {
+    "repo": "zhangsongbo365/nudenet_onnx",
+    "revision": "0ae0d1dc2a9f6ab9573b0de7e07676a3a6e53719",
+    "path": "640m.onnx",
+    "size": 103538690,
+    "digest": "5fd488c39acfb268efb4a92bce4fbc95967c059bd7ee1c01026fcaf81aec5c9e"
+  }
+]

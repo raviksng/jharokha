@@ -1,0 +1,5 @@
+JHAROKHA_BUNDLE = com.rks.jharokha
+GOOGLE_CLIENT_ID = unconfigured
+GOOGLE_REVERSED_ID = com.rks.jharokha.unconfigured
+OWNER_EMAIL = unconfigured
+#include? "Local.xcconfig"

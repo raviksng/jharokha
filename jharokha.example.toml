@@ -1,0 +1,61 @@
+[paths]
+root = "~/JharokhaPreview"
+
+[ai]
+channel = "disabled"            # subscription | api | local_only   (D1)
+cloud_may_see = "none"     # everyone_only | none | all         (D2)
+judge_model = "claude-opus-5-5"
+planner_model = "claude-opus-5-5"
+judge_effort = "low"                # API channel only
+local_vlm = "mlx-community/Qwen2.5-VL-7B-Instruct-4bit"
+max_concurrency = 2
+spend_stop_usd = 0                 # API channel; hard stop
+
+[models]
+embedder = "siglip2-so400m"         # siglip2-so400m | openclip-vitl14
+faces = "insightface-buffalo_l"
+nudity = "nudenet-640m"
+
+[tiering]
+explicit_hi = 0.50
+explicit_lo = 0.20
+revealing_hi = 0.40
+revealing_lo = 0.20
+text_heavy_words = 12
+judge_min_confidence = 0.7
+
+[quality]
+w_sharp = 0.25
+w_exposure = 0.15
+w_eyes = 0.20
+w_face_size = 0.10
+w_aesthetic = 0.30
+
+[rank]
+w_quality = 0.45
+w_search = 0.30
+w_people = 0.15
+w_judge = 0.10
+mmr_lambda = 0.7
+event_cap_share = 0.25
+
+[dedupe]
+phash_max_distance = 8
+embed_min_cosine = 0.95
+window_minutes = 10
+
+[events]
+gap_hours = 6
+jump_km = 50
+
+[audiences.living_room]
+tiers = ["everyone"]
+target = "google:Living room"
+
+[audiences.tv]
+tiers = ["everyone"]
+target = "google:TV"
+
+[audiences.bedroom]
+tiers = ["everyone", "just_us"]
+target = "google:Bedroom shared + export:bedroom"
